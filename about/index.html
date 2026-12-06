@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>About</title>
+<style>
+:root {
+  --bg: #f7f6f3;
+  --card-bg: #ffffff;
+  --text: rgb(55, 53, 47);
+  --text-dim: rgba(55, 53, 47, 0.55);
+  --accent: #37352f;
+  --border: rgba(55, 53, 47, 0.12);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #191918;
+    --card-bg: #232221;
+    --text: rgba(255, 255, 255, 0.92);
+    --text-dim: rgba(255, 255, 255, 0.52);
+    --accent: #ffffff;
+    --border: rgba(255, 255, 255, 0.14);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Pretendard, sans-serif;
+  color: var(--text);
+  padding: calc(28px + var(--safe-top)) 20px calc(40px + var(--safe-bottom));
+}
+.wrap { max-width: 640px; margin: 0 auto; }
+.back-link { font-size: 0.85rem; color: var(--text-dim); text-decoration: none; }
+h1 { font-size: clamp(1.6rem, 7vw, 2.1rem); font-weight: 800; letter-spacing: -0.02em; margin: 0.6em 0 0.5em; }
+.disclosure { font-size: 0.8rem; color: var(--text-dim); line-height: 1.5; margin: 0 0 1.6em; }
+.profile { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 1.2em 0 1.6em; }
+.profile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: var(--card-bg); }
+.bio { font-size: 1.05rem; line-height: 1.8; }
+.bio p { margin: 0 0 1.1em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>About</h1>
+  <p class="disclosure">AI-generated · Written by Claude on 2026-10-09 from the posts on this site. Not the author's own words.</p>
+  <div class="profile">
+    <img src="profile-1.webp" alt="프로필 사진 1" loading="eager">
+    <img src="profile-2.webp" alt="프로필 사진 2" loading="eager">
+    <img src="profile-3.webp" alt="프로필 사진 3" loading="eager">
+  </div>
+  <div class="bio">
+    <p>This is glenn.kim's archive — mainly a personal record, shared here in case it's
+    useful to someone else too. A good chunk of it is technical: write-ups on AI, software,
+    infrastructure and engineering practice. There's also a long record of thinking about and trying
+    to build a better organization, plus a range of notes on other subjects, written more out
+    of curiosity than expertise.</p>
+
+    <p>It's not all tech, though — there are book and movie reviews, travel stories, and thoughts
+    on leadership and what it's like working on a team.</p>
+
+    <p>The one thing that keeps showing up: turning whatever just happened — a problem at work, a
+    trip, a book — into something worth writing down. Posts usually end with a takeaway, not just
+    a story, and stay honest about what worked and what didn't.</p>
+  </div>
+  <p class="social" style="margin:1.6em 0 0;font-size:0.92rem"><a href="https://www.instagram.com/glenn.1.p.p" target="_blank" rel="noopener noreferrer" style="color:var(--text-dim);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:3px">Instagram ↗</a> · <a href="https://www.linkedin.com/in/jinwookim0/" target="_blank" rel="noopener noreferrer" style="color:var(--text-dim);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:3px">LinkedIn ↗</a> · <a href="https://github.com/jinwookim0" target="_blank" rel="noopener noreferrer" style="color:var(--text-dim);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:3px">GitHub ↗</a></p>
+</div>
+</body>
+</html>
